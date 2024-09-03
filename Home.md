@@ -5,11 +5,11 @@ The Library should have support for every OpenAI API
 The APIs to be supported are
 
 1. Chat - https://platform.openai.com/docs/api-reference/chat (POST https://api.openai.com/v1/chat/completions)
- 1. Default
- 2. Image Input
- 3. Streaming
- 4. Functions
- 5. LogProb
+ Default
+ Image Input
+ Streaming
+ Functions
+ LogProb
 
 
 
